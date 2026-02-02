@@ -1,3 +1,4 @@
 Day 3 - Git basics
 Learning git init, add, commit
 Learning git diff and status
+Learning about branches
