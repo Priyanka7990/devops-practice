@@ -1,0 +1,3 @@
+Day 3 - Git basics
+Learning git init, add, commit
+
